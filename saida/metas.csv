@@ -1,0 +1,5 @@
+categoria,meta_faturamento,unidades,faturamento,lucro_bruto,diferenca_meta,situacao
+Periféricos,10000.0,106,13989.4,7451.6,3989.4,Atingida
+Acessórios,9000.0,102,7369.8,4286.6,-1630.2,Abaixo
+Armazenamento,10000.0,55,9674.5,3449.5,-325.5,Abaixo
+Áudio,8000.0,89,19441.100000000002,8963.1,11441.1,Atingida

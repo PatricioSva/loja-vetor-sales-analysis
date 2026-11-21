@@ -1,0 +1,215 @@
+pedido,data,produto,categoria,canal,quantidade,preco_unitario,custo_unitario,status
+V0001,2026-09-01,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0002,2026-09-01,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0003,2026-09-01,Mouse sem fio,Periféricos,Marketplace,1,79.90,36.20,Concluída
+V0004,2026-09-01,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0005,2026-09-01,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0006,2026-09-01,Suporte notebook,Acessórios,Site,1,89.90,39.00,Concluída
+V0007,2026-09-01,Hub USB-C,Acessórios,Loja física,1,129.90,58.20,Concluída
+V0008,2026-09-02,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0009,2026-09-02,Teclado mecânico,Periféricos,Loja física,1,239.90,116.00,Concluída
+V0010,2026-09-02,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0011,2026-09-02,Headset,Áudio,Site,3,179.90,88.00,Concluída
+V0012,2026-09-02,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0013,2026-09-02,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0014,2026-09-02,Microfone USB,Áudio,Site,2,249.90,142.00,Concluída
+V0015,2026-09-03,Suporte notebook,Acessórios,Marketplace,2,89.90,39.00,Concluída
+V0016,2026-09-03,SSD 500 GB,Armazenamento,Marketplace,3,279.90,190.00,Concluída
+V0017,2026-09-03,Pendrive 64 GB,Armazenamento,Loja física,2,59.90,27.50,Concluída
+V0018,2026-09-03,Mouse sem fio,Periféricos,Loja física,3,79.90,36.20,Concluída
+V0019,2026-09-03,Hub USB-C,Acessórios,Marketplace,3,129.90,58.20,Concluída
+V0020,2026-09-03,Headset,Áudio,Loja física,2,179.90,88.00,Concluída
+V0021,2026-09-03,Pendrive 64 GB,Armazenamento,Loja física,3,59.90,27.50,Concluída
+V0022,2026-09-04,Pendrive 64 GB,Armazenamento,Site,1,59.90,27.50,Concluída
+V0023,2026-09-04,Teclado mecânico,Periféricos,Loja física,2,239.90,116.00,Concluída
+V0024,2026-09-04,Suporte notebook,Acessórios,Marketplace,1,89.90,39.00,Concluída
+V0025,2026-09-04,Mousepad,Periféricos,Marketplace,1,39.90,14.50,Concluída
+V0026,2026-09-04,Cabo USB-C,Acessórios,Loja física,2,29.90,9.50,Concluída
+V0027,2026-09-04,Suporte notebook,Acessórios,Loja física,3,89.90,39.00,Concluída
+V0028,2026-09-04,Cabo USB-C,Acessórios,Loja física,2,29.90,9.50,Concluída
+V0029,2026-09-05,Headset,Áudio,Loja física,2,179.90,88.00,Concluída
+V0030,2026-09-05,Microfone USB,Áudio,Site,1,249.90,142.00,Concluída
+V0031,2026-09-05,Headset,Áudio,Site,3,179.90,88.00,Concluída
+V0032,2026-09-05,Headset,Áudio,Site,1,179.90,88.00,Concluída
+V0033,2026-09-05,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0034,2026-09-05,Teclado mecânico,Periféricos,Loja física,1,239.90,116.00,Concluída
+V0035,2026-09-05,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0036,2026-09-06,Mouse sem fio,Periféricos,Marketplace,1,79.90,36.20,Concluída
+V0037,2026-09-06,Mousepad,Periféricos,Site,3,39.90,14.50,Concluída
+V0038,2026-09-06,Pendrive 64 GB,Armazenamento,Marketplace,2,59.90,27.50,Concluída
+V0039,2026-09-06,Teclado mecânico,Periféricos,Loja física,2,239.90,116.00,Concluída
+V0040,2026-09-06,Microfone USB,Áudio,Marketplace,3,249.90,142.00,Concluída
+V0041,2026-09-06,Cabo USB-C,Acessórios,Site,3,29.90,9.50,Concluída
+V0042,2026-09-06,Cabo USB-C,Acessórios,Loja física,1,29.90,9.50,Concluída
+V0043,2026-09-07,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0044,2026-09-07,Cabo USB-C,Acessórios,Site,3,29.90,9.50,Concluída
+V0045,2026-09-07,Mouse sem fio,Periféricos,Site,1,79.90,36.20,Concluída
+V0046,2026-09-07,Microfone USB,Áudio,Site,1,249.90,142.00,Concluída
+V0047,2026-09-07,Mouse sem fio,Periféricos,Loja física,1,79.90,36.20,Concluída
+V0048,2026-09-07,Hub USB-C,Acessórios,Loja física,2,129.90,58.20,Concluída
+V0049,2026-09-07,Headset,Áudio,Site,1,179.90,88.00,Concluída
+V0050,2026-09-08,Cabo USB-C,Acessórios,Loja física,3,29.90,9.50,Concluída
+V0051,2026-09-08,Headset,Áudio,Loja física,2,179.90,88.00,Concluída
+V0052,2026-09-08,Teclado mecânico,Periféricos,Marketplace,2,239.90,116.00,Concluída
+V0053,2026-09-08,Microfone USB,Áudio,Marketplace,1,249.90,142.00,Concluída
+V0054,2026-09-08,Suporte notebook,Acessórios,Loja física,2,89.90,39.00,Concluída
+V0055,2026-09-08,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0056,2026-09-08,Cabo USB-C,Acessórios,Loja física,1,29.90,9.50,Concluída
+V0057,2026-09-09,Microfone USB,Áudio,Marketplace,1,249.90,142.00,Concluída
+V0058,2026-09-09,Mouse sem fio,Periféricos,Site,1,79.90,36.20,Concluída
+V0059,2026-09-09,Hub USB-C,Acessórios,Site,1,129.90,58.20,Concluída
+V0060,2026-09-09,Suporte notebook,Acessórios,Loja física,2,89.90,39.00,Concluída
+V0061,2026-09-09,SSD 500 GB,Armazenamento,Marketplace,1,279.90,190.00,Concluída
+V0062,2026-09-09,Microfone USB,Áudio,Loja física,2,249.90,142.00,Concluída
+V0063,2026-09-09,Hub USB-C,Acessórios,Site,2,129.90,58.20,Concluída
+V0064,2026-09-10,Headset,Áudio,Marketplace,3,179.90,88.00,Concluída
+V0065,2026-09-10,Microfone USB,Áudio,Site,2,249.90,142.00,Concluída
+V0066,2026-09-10,Teclado mecânico,Periféricos,Site,1,239.90,116.00,Concluída
+V0067,2026-09-10,Hub USB-C,Acessórios,Site,2,129.90,58.20,Concluída
+V0068,2026-09-10,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0069,2026-09-10,Microfone USB,Áudio,Loja física,2,249.90,142.00,Concluída
+V0070,2026-09-10,Pendrive 64 GB,Armazenamento,Loja física,2,59.90,27.50,Concluída
+V0071,2026-09-11,Microfone USB,Áudio,Loja física,3,249.90,142.00,Concluída
+V0072,2026-09-11,Teclado mecânico,Periféricos,Loja física,1,239.90,116.00,Concluída
+V0073,2026-09-11,Teclado mecânico,Periféricos,Site,3,239.90,116.00,Concluída
+V0074,2026-09-11,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0075,2026-09-11,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0076,2026-09-11,Headset,Áudio,Site,3,179.90,88.00,Concluída
+V0077,2026-09-11,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0078,2026-09-12,Teclado mecânico,Periféricos,Marketplace,2,239.90,116.00,Concluída
+V0079,2026-09-12,Cabo USB-C,Acessórios,Site,3,29.90,9.50,Concluída
+V0080,2026-09-12,Mouse sem fio,Periféricos,Loja física,1,79.90,36.20,Concluída
+V0081,2026-09-12,Cabo USB-C,Acessórios,Marketplace,2,29.90,9.50,Concluída
+V0082,2026-09-12,Hub USB-C,Acessórios,Site,1,129.90,58.20,Concluída
+V0083,2026-09-12,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0084,2026-09-12,Pendrive 64 GB,Armazenamento,Site,2,59.90,27.50,Concluída
+V0085,2026-09-13,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0086,2026-09-13,Suporte notebook,Acessórios,Marketplace,3,89.90,39.00,Concluída
+V0087,2026-09-13,Cabo USB-C,Acessórios,Loja física,1,29.90,9.50,Concluída
+V0088,2026-09-13,Hub USB-C,Acessórios,Marketplace,2,129.90,58.20,Concluída
+V0089,2026-09-13,Headset,Áudio,Loja física,3,179.90,88.00,Concluída
+V0090,2026-09-13,Hub USB-C,Acessórios,Loja física,1,129.90,58.20,Concluída
+V0091,2026-09-13,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0092,2026-09-14,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0093,2026-09-14,Headset,Áudio,Loja física,2,179.90,88.00,Concluída
+V0094,2026-09-14,Teclado mecânico,Periféricos,Marketplace,1,239.90,116.00,Concluída
+V0095,2026-09-14,Mousepad,Periféricos,Site,2,39.90,14.50,Concluída
+V0096,2026-09-14,Mousepad,Periféricos,Loja física,1,39.90,14.50,Concluída
+V0097,2026-09-14,Suporte notebook,Acessórios,Marketplace,3,89.90,39.00,Concluída
+V0098,2026-09-14,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0099,2026-09-15,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0100,2026-09-15,Teclado mecânico,Periféricos,Site,1,239.90,116.00,Concluída
+V0101,2026-09-15,Cabo USB-C,Acessórios,Loja física,1,29.90,9.50,Concluída
+V0102,2026-09-15,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0103,2026-09-15,Suporte notebook,Acessórios,Loja física,2,89.90,39.00,Concluída
+V0104,2026-09-15,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0105,2026-09-15,Mouse sem fio,Periféricos,Site,2,79.90,36.20,Concluída
+V0106,2026-09-16,Mouse sem fio,Periféricos,Site,2,79.90,36.20,Concluída
+V0107,2026-09-16,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0108,2026-09-16,Mouse sem fio,Periféricos,Loja física,2,79.90,36.20,Concluída
+V0109,2026-09-16,Teclado mecânico,Periféricos,Loja física,2,239.90,116.00,Concluída
+V0110,2026-09-16,Mousepad,Periféricos,Site,1,39.90,14.50,Concluída
+V0111,2026-09-16,Teclado mecânico,Periféricos,Site,3,239.90,116.00,Concluída
+V0112,2026-09-16,Microfone USB,Áudio,Loja física,3,249.90,142.00,Concluída
+V0113,2026-09-17,Cabo USB-C,Acessórios,Marketplace,2,29.90,9.50,Concluída
+V0114,2026-09-17,Mousepad,Periféricos,Marketplace,1,39.90,14.50,Concluída
+V0115,2026-09-17,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0116,2026-09-17,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0117,2026-09-17,Mousepad,Periféricos,Loja física,3,39.90,14.50,Concluída
+V0118,2026-09-17,Pendrive 64 GB,Armazenamento,Loja física,1,59.90,27.50,Concluída
+V0119,2026-09-17,Mouse sem fio,Periféricos,Loja física,2,79.90,36.20,Concluída
+V0120,2026-09-18,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0121,2026-09-18,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0122,2026-09-18,Mouse sem fio,Periféricos,Marketplace,1,79.90,36.20,Concluída
+V0123,2026-09-18,Mouse sem fio,Periféricos,Marketplace,2,79.90,36.20,Concluída
+V0124,2026-09-18,Hub USB-C,Acessórios,Site,1,129.90,58.20,Concluída
+V0125,2026-09-18,Teclado mecânico,Periféricos,Loja física,2,239.90,116.00,Concluída
+V0126,2026-09-18,Cabo USB-C,Acessórios,Loja física,2,29.90,9.50,Concluída
+V0127,2026-09-19,Teclado mecânico,Periféricos,Site,2,239.90,116.00,Concluída
+V0128,2026-09-19,Microfone USB,Áudio,Loja física,2,249.90,142.00,Concluída
+V0129,2026-09-19,Teclado mecânico,Periféricos,Loja física,1,239.90,116.00,Concluída
+V0130,2026-09-19,Pendrive 64 GB,Armazenamento,Site,2,59.90,27.50,Concluída
+V0131,2026-09-19,Suporte notebook,Acessórios,Site,1,89.90,39.00,Concluída
+V0132,2026-09-19,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0133,2026-09-19,Cabo USB-C,Acessórios,Loja física,2,29.90,9.50,Concluída
+V0134,2026-09-20,Mouse sem fio,Periféricos,Site,2,79.90,36.20,Concluída
+V0135,2026-09-20,Cabo USB-C,Acessórios,Loja física,3,29.90,9.50,Concluída
+V0136,2026-09-20,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0137,2026-09-20,Headset,Áudio,Site,2,179.90,88.00,Concluída
+V0138,2026-09-20,Pendrive 64 GB,Armazenamento,Site,1,59.90,27.50,Concluída
+V0139,2026-09-20,Cabo USB-C,Acessórios,Loja física,1,29.90,9.50,Concluída
+V0140,2026-09-20,Microfone USB,Áudio,Loja física,2,249.90,142.00,Concluída
+V0141,2026-09-21,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0142,2026-09-21,Suporte notebook,Acessórios,Site,3,89.90,39.00,Concluída
+V0143,2026-09-21,Mousepad,Periféricos,Loja física,1,39.90,14.50,Concluída
+V0144,2026-09-21,Cabo USB-C,Acessórios,Site,1,29.90,9.50,Concluída
+V0145,2026-09-21,SSD 500 GB,Armazenamento,Marketplace,2,279.90,190.00,Concluída
+V0146,2026-09-21,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0147,2026-09-21,SSD 500 GB,Armazenamento,Marketplace,3,279.90,190.00,Concluída
+V0148,2026-09-22,Microfone USB,Áudio,Loja física,2,249.90,142.00,Concluída
+V0149,2026-09-22,SSD 500 GB,Armazenamento,Site,3,279.90,190.00,Concluída
+V0150,2026-09-22,SSD 500 GB,Armazenamento,Loja física,2,279.90,190.00,Concluída
+V0151,2026-09-22,Mouse sem fio,Periféricos,Loja física,1,79.90,36.20,Concluída
+V0152,2026-09-22,Hub USB-C,Acessórios,Site,2,129.90,58.20,Concluída
+V0153,2026-09-22,Suporte notebook,Acessórios,Site,1,89.90,39.00,Concluída
+V0154,2026-09-22,Mouse sem fio,Periféricos,Site,1,79.90,36.20,Concluída
+V0155,2026-09-23,Cabo USB-C,Acessórios,Loja física,2,29.90,9.50,Concluída
+V0156,2026-09-23,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0157,2026-09-23,Microfone USB,Áudio,Site,3,249.90,142.00,Concluída
+V0158,2026-09-23,Headset,Áudio,Loja física,1,179.90,88.00,Concluída
+V0159,2026-09-23,Mouse sem fio,Periféricos,Loja física,1,79.90,36.20,Concluída
+V0160,2026-09-23,Teclado mecânico,Periféricos,Loja física,1,239.90,116.00,Concluída
+V0161,2026-09-23,Cabo USB-C,Acessórios,Site,1,29.90,9.50,Concluída
+V0162,2026-09-24,Headset,Áudio,Site,1,179.90,88.00,Concluída
+V0163,2026-09-24,Mouse sem fio,Periféricos,Marketplace,2,79.90,36.20,Concluída
+V0164,2026-09-24,SSD 500 GB,Armazenamento,Loja física,3,279.90,190.00,Concluída
+V0165,2026-09-24,Suporte notebook,Acessórios,Site,1,89.90,39.00,Concluída
+V0166,2026-09-24,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0167,2026-09-24,Teclado mecânico,Periféricos,Marketplace,3,239.90,116.00,Concluída
+V0168,2026-09-24,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0169,2026-09-25,Mousepad,Periféricos,Loja física,1,39.90,14.50,Concluída
+V0170,2026-09-25,Microfone USB,Áudio,Site,1,249.90,142.00,Concluída
+V0171,2026-09-25,Headset,Áudio,Loja física,3,179.90,88.00,Concluída
+V0172,2026-09-25,Suporte notebook,Acessórios,Loja física,2,89.90,39.00,Concluída
+V0173,2026-09-25,Microfone USB,Áudio,Loja física,1,249.90,142.00,Concluída
+V0174,2026-09-25,Cabo USB-C,Acessórios,Site,2,29.90,9.50,Concluída
+V0175,2026-09-25,Cabo USB-C,Acessórios,Marketplace,1,29.90,9.50,Concluída
+V0176,2026-09-26,Teclado mecânico,Periféricos,Loja física,3,239.90,116.00,Concluída
+V0177,2026-09-26,Hub USB-C,Acessórios,Loja física,1,129.90,58.20,Concluída
+V0178,2026-09-26,Microfone USB,Áudio,Marketplace,3,249.90,142.00,Concluída
+V0179,2026-09-26,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0180,2026-09-26,SSD 500 GB,Armazenamento,Site,1,279.90,190.00,Concluída
+V0181,2026-09-26,Cabo USB-C,Acessórios,Marketplace,3,29.90,9.50,Concluída
+V0182,2026-09-26,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0183,2026-09-27,Mouse sem fio,Periféricos,Loja física,1,79.90,36.20,Concluída
+V0184,2026-09-27,Mouse sem fio,Periféricos,Loja física,2,79.90,36.20,Concluída
+V0185,2026-09-27,Pendrive 64 GB,Armazenamento,Marketplace,1,59.90,27.50,Concluída
+V0186,2026-09-27,Mousepad,Periféricos,Loja física,1,39.90,14.50,Concluída
+V0187,2026-09-27,Hub USB-C,Acessórios,Site,2,129.90,58.20,Concluída
+V0188,2026-09-27,Headset,Áudio,Site,2,179.90,88.00,Concluída
+V0189,2026-09-27,Mousepad,Periféricos,Marketplace,2,39.90,14.50,Concluída
+V0190,2026-09-28,Teclado mecânico,Periféricos,Loja física,3,239.90,116.00,Concluída
+V0191,2026-09-28,Mouse sem fio,Periféricos,Site,2,79.90,36.20,Concluída
+V0192,2026-09-28,Microfone USB,Áudio,Loja física,3,249.90,142.00,Concluída
+V0193,2026-09-28,Cabo USB-C,Acessórios,Site,2,29.90,9.50,Concluída
+V0194,2026-09-28,Teclado mecânico,Periféricos,Loja física,2,239.90,116.00,Concluída
+V0195,2026-09-28,Suporte notebook,Acessórios,Loja física,2,89.90,39.00,Concluída
+V0196,2026-09-28,Teclado mecânico,Periféricos,Site,1,239.90,116.00,Concluída
+V0197,2026-09-29,SSD 500 GB,Armazenamento,Site,1,279.90,190.00,Concluída
+V0198,2026-09-29,Mousepad,Periféricos,Marketplace,1,39.90,14.50,Concluída
+V0199,2026-09-29,Microfone USB,Áudio,Site,1,249.90,142.00,Concluída
+V0200,2026-09-29,Teclado mecânico,Periféricos,Site,2,239.90,116.00,Concluída
+V0201,2026-09-29,Mouse sem fio,Periféricos,Marketplace,1,79.90,36.20,Concluída
+V0202,2026-09-29,Headset,Áudio,Site,1,179.90,88.00,Concluída
+V0203,2026-09-29,Mousepad,Periféricos,Loja física,2,39.90,14.50,Concluída
+V0204,2026-09-30,Suporte notebook,Acessórios,Marketplace,1,89.90,39.00,Concluída
+V0205,2026-09-30,Microfone USB,Áudio,Marketplace,3,249.90,142.00,Concluída
+V0206,2026-09-30,Mouse sem fio,Periféricos,Site,1,79.90,36.20,Concluída
+V0207,2026-09-30,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V0208,2026-09-30,SSD 500 GB,Armazenamento,Loja física,1,279.90,190.00,Concluída
+V0209,2026-09-30,Pendrive 64 GB,Armazenamento,Loja física,2,59.90,27.50,Concluída
+V0210,2026-09-30,Pendrive 64 GB,Armazenamento,Site,1,59.90,27.50,Concluída
+V0010,2026-09-02,Suporte notebook,Acessórios,Loja física,1,89.90,39.00,Concluída
+V9991,2026-09-18,Mousepad,Periféricos,Site,2,39.90,14.50,Cancelada
+V9992,2026-09-20,Cabo USB-C,Acessórios,Loja física,0,29.90,9.50,Concluída
+,2026-09-21,Hub USB-C,Acessórios,Marketplace,1,129.90,58.20,Concluída
