@@ -1,0 +1,5 @@
+reason,removed_records
+missing_order_id,1
+incomplete_order,1
+invalid_values,1
+duplicate_orders,1

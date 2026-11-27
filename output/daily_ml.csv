@@ -1,4 +1,4 @@
-data,pedidos,unidades,faturamento,lucro_bruto,dia_mes,dia_semana
+date,orders,units,revenue,gross_profit,day_of_month,day_of_week
 2026-09-01,7,7,1069.3,524.9,1,1
 2026-09-02,7,10,1959.0,896.5,2,2
 2026-09-03,7,18,2308.2,1063.5,3,3

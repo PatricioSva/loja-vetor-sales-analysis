@@ -1,0 +1,5 @@
+category,revenue_target,units,revenue,gross_profit,target_difference,status
+Peripherals,10000.0,106,13989.4,7451.6,3989.4,Achieved
+Accessories,9000.0,102,7369.8,4286.6,-1630.2,Below Target
+Storage,10000.0,55,9674.5,3449.5,-325.5,Below Target
+Audio,8000.0,89,19441.100000000002,8963.1,11441.1,Achieved

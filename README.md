@@ -45,12 +45,12 @@ Gross profit is calculated as sales revenue minus product acquisition costs. It 
 
 ```text
 loja-vetor-sales-analysis/
-├── dados/           # Input datasets
-├── saida/           # Processed data and charts
-├── entrega/         # Excel deliverable
+├── data/           # Input datasets
+├── output/           # Processed data and charts
+├── deliverables/         # Excel deliverable
 ├── tests/           # Automated tests
-├── gerar_dados.py   # Synthetic data generation
-├── analise.py       # Data analysis pipeline
+├── generate_data.py   # Synthetic data generation
+├── analysis.py       # Data analysis pipeline
 ├── REPORT.md     # Technical report
 ├── DEVELOPMENT_LOG.md     # Development log
 ├── requirements.txt
@@ -63,15 +63,15 @@ loja-vetor-sales-analysis/
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python analise.py
+python analysis.py
 python -m unittest discover -s tests -v
 ```
 
 To regenerate the synthetic input datasets:
 
 ```bash
-python gerar_dados.py
-python analise.py
+python generate_data.py
+python analysis.py
 ```
 
 The Excel deliverable is provided separately. The analysis script regenerates CSV outputs and charts, but does not automatically regenerate the Excel workbook.

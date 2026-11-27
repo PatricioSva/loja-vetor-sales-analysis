@@ -1,0 +1,215 @@
+order_id,date,product,category,channel,quantity,unit_price,unit_cost,status
+V0001,2026-09-01,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0002,2026-09-01,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0003,2026-09-01,Wireless Mouse,Peripherals,Marketplace,1,79.90,36.20,Completed
+V0004,2026-09-01,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0005,2026-09-01,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0006,2026-09-01,Laptop Stand,Accessories,Website,1,89.90,39.00,Completed
+V0007,2026-09-01,USB-C Hub,Accessories,Physical Store,1,129.90,58.20,Completed
+V0008,2026-09-02,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0009,2026-09-02,Mechanical Keyboard,Peripherals,Physical Store,1,239.90,116.00,Completed
+V0010,2026-09-02,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0011,2026-09-02,Headset,Audio,Website,3,179.90,88.00,Completed
+V0012,2026-09-02,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0013,2026-09-02,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0014,2026-09-02,USB Microphone,Audio,Website,2,249.90,142.00,Completed
+V0015,2026-09-03,Laptop Stand,Accessories,Marketplace,2,89.90,39.00,Completed
+V0016,2026-09-03,500 GB SSD,Storage,Marketplace,3,279.90,190.00,Completed
+V0017,2026-09-03,64 GB Flash Drive,Storage,Physical Store,2,59.90,27.50,Completed
+V0018,2026-09-03,Wireless Mouse,Peripherals,Physical Store,3,79.90,36.20,Completed
+V0019,2026-09-03,USB-C Hub,Accessories,Marketplace,3,129.90,58.20,Completed
+V0020,2026-09-03,Headset,Audio,Physical Store,2,179.90,88.00,Completed
+V0021,2026-09-03,64 GB Flash Drive,Storage,Physical Store,3,59.90,27.50,Completed
+V0022,2026-09-04,64 GB Flash Drive,Storage,Website,1,59.90,27.50,Completed
+V0023,2026-09-04,Mechanical Keyboard,Peripherals,Physical Store,2,239.90,116.00,Completed
+V0024,2026-09-04,Laptop Stand,Accessories,Marketplace,1,89.90,39.00,Completed
+V0025,2026-09-04,Mousepad,Peripherals,Marketplace,1,39.90,14.50,Completed
+V0026,2026-09-04,USB-C Cable,Accessories,Physical Store,2,29.90,9.50,Completed
+V0027,2026-09-04,Laptop Stand,Accessories,Physical Store,3,89.90,39.00,Completed
+V0028,2026-09-04,USB-C Cable,Accessories,Physical Store,2,29.90,9.50,Completed
+V0029,2026-09-05,Headset,Audio,Physical Store,2,179.90,88.00,Completed
+V0030,2026-09-05,USB Microphone,Audio,Website,1,249.90,142.00,Completed
+V0031,2026-09-05,Headset,Audio,Website,3,179.90,88.00,Completed
+V0032,2026-09-05,Headset,Audio,Website,1,179.90,88.00,Completed
+V0033,2026-09-05,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0034,2026-09-05,Mechanical Keyboard,Peripherals,Physical Store,1,239.90,116.00,Completed
+V0035,2026-09-05,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0036,2026-09-06,Wireless Mouse,Peripherals,Marketplace,1,79.90,36.20,Completed
+V0037,2026-09-06,Mousepad,Peripherals,Website,3,39.90,14.50,Completed
+V0038,2026-09-06,64 GB Flash Drive,Storage,Marketplace,2,59.90,27.50,Completed
+V0039,2026-09-06,Mechanical Keyboard,Peripherals,Physical Store,2,239.90,116.00,Completed
+V0040,2026-09-06,USB Microphone,Audio,Marketplace,3,249.90,142.00,Completed
+V0041,2026-09-06,USB-C Cable,Accessories,Website,3,29.90,9.50,Completed
+V0042,2026-09-06,USB-C Cable,Accessories,Physical Store,1,29.90,9.50,Completed
+V0043,2026-09-07,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0044,2026-09-07,USB-C Cable,Accessories,Website,3,29.90,9.50,Completed
+V0045,2026-09-07,Wireless Mouse,Peripherals,Website,1,79.90,36.20,Completed
+V0046,2026-09-07,USB Microphone,Audio,Website,1,249.90,142.00,Completed
+V0047,2026-09-07,Wireless Mouse,Peripherals,Physical Store,1,79.90,36.20,Completed
+V0048,2026-09-07,USB-C Hub,Accessories,Physical Store,2,129.90,58.20,Completed
+V0049,2026-09-07,Headset,Audio,Website,1,179.90,88.00,Completed
+V0050,2026-09-08,USB-C Cable,Accessories,Physical Store,3,29.90,9.50,Completed
+V0051,2026-09-08,Headset,Audio,Physical Store,2,179.90,88.00,Completed
+V0052,2026-09-08,Mechanical Keyboard,Peripherals,Marketplace,2,239.90,116.00,Completed
+V0053,2026-09-08,USB Microphone,Audio,Marketplace,1,249.90,142.00,Completed
+V0054,2026-09-08,Laptop Stand,Accessories,Physical Store,2,89.90,39.00,Completed
+V0055,2026-09-08,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0056,2026-09-08,USB-C Cable,Accessories,Physical Store,1,29.90,9.50,Completed
+V0057,2026-09-09,USB Microphone,Audio,Marketplace,1,249.90,142.00,Completed
+V0058,2026-09-09,Wireless Mouse,Peripherals,Website,1,79.90,36.20,Completed
+V0059,2026-09-09,USB-C Hub,Accessories,Website,1,129.90,58.20,Completed
+V0060,2026-09-09,Laptop Stand,Accessories,Physical Store,2,89.90,39.00,Completed
+V0061,2026-09-09,500 GB SSD,Storage,Marketplace,1,279.90,190.00,Completed
+V0062,2026-09-09,USB Microphone,Audio,Physical Store,2,249.90,142.00,Completed
+V0063,2026-09-09,USB-C Hub,Accessories,Website,2,129.90,58.20,Completed
+V0064,2026-09-10,Headset,Audio,Marketplace,3,179.90,88.00,Completed
+V0065,2026-09-10,USB Microphone,Audio,Website,2,249.90,142.00,Completed
+V0066,2026-09-10,Mechanical Keyboard,Peripherals,Website,1,239.90,116.00,Completed
+V0067,2026-09-10,USB-C Hub,Accessories,Website,2,129.90,58.20,Completed
+V0068,2026-09-10,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0069,2026-09-10,USB Microphone,Audio,Physical Store,2,249.90,142.00,Completed
+V0070,2026-09-10,64 GB Flash Drive,Storage,Physical Store,2,59.90,27.50,Completed
+V0071,2026-09-11,USB Microphone,Audio,Physical Store,3,249.90,142.00,Completed
+V0072,2026-09-11,Mechanical Keyboard,Peripherals,Physical Store,1,239.90,116.00,Completed
+V0073,2026-09-11,Mechanical Keyboard,Peripherals,Website,3,239.90,116.00,Completed
+V0074,2026-09-11,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0075,2026-09-11,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0076,2026-09-11,Headset,Audio,Website,3,179.90,88.00,Completed
+V0077,2026-09-11,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0078,2026-09-12,Mechanical Keyboard,Peripherals,Marketplace,2,239.90,116.00,Completed
+V0079,2026-09-12,USB-C Cable,Accessories,Website,3,29.90,9.50,Completed
+V0080,2026-09-12,Wireless Mouse,Peripherals,Physical Store,1,79.90,36.20,Completed
+V0081,2026-09-12,USB-C Cable,Accessories,Marketplace,2,29.90,9.50,Completed
+V0082,2026-09-12,USB-C Hub,Accessories,Website,1,129.90,58.20,Completed
+V0083,2026-09-12,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0084,2026-09-12,64 GB Flash Drive,Storage,Website,2,59.90,27.50,Completed
+V0085,2026-09-13,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0086,2026-09-13,Laptop Stand,Accessories,Marketplace,3,89.90,39.00,Completed
+V0087,2026-09-13,USB-C Cable,Accessories,Physical Store,1,29.90,9.50,Completed
+V0088,2026-09-13,USB-C Hub,Accessories,Marketplace,2,129.90,58.20,Completed
+V0089,2026-09-13,Headset,Audio,Physical Store,3,179.90,88.00,Completed
+V0090,2026-09-13,USB-C Hub,Accessories,Physical Store,1,129.90,58.20,Completed
+V0091,2026-09-13,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0092,2026-09-14,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0093,2026-09-14,Headset,Audio,Physical Store,2,179.90,88.00,Completed
+V0094,2026-09-14,Mechanical Keyboard,Peripherals,Marketplace,1,239.90,116.00,Completed
+V0095,2026-09-14,Mousepad,Peripherals,Website,2,39.90,14.50,Completed
+V0096,2026-09-14,Mousepad,Peripherals,Physical Store,1,39.90,14.50,Completed
+V0097,2026-09-14,Laptop Stand,Accessories,Marketplace,3,89.90,39.00,Completed
+V0098,2026-09-14,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0099,2026-09-15,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0100,2026-09-15,Mechanical Keyboard,Peripherals,Website,1,239.90,116.00,Completed
+V0101,2026-09-15,USB-C Cable,Accessories,Physical Store,1,29.90,9.50,Completed
+V0102,2026-09-15,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0103,2026-09-15,Laptop Stand,Accessories,Physical Store,2,89.90,39.00,Completed
+V0104,2026-09-15,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0105,2026-09-15,Wireless Mouse,Peripherals,Website,2,79.90,36.20,Completed
+V0106,2026-09-16,Wireless Mouse,Peripherals,Website,2,79.90,36.20,Completed
+V0107,2026-09-16,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0108,2026-09-16,Wireless Mouse,Peripherals,Physical Store,2,79.90,36.20,Completed
+V0109,2026-09-16,Mechanical Keyboard,Peripherals,Physical Store,2,239.90,116.00,Completed
+V0110,2026-09-16,Mousepad,Peripherals,Website,1,39.90,14.50,Completed
+V0111,2026-09-16,Mechanical Keyboard,Peripherals,Website,3,239.90,116.00,Completed
+V0112,2026-09-16,USB Microphone,Audio,Physical Store,3,249.90,142.00,Completed
+V0113,2026-09-17,USB-C Cable,Accessories,Marketplace,2,29.90,9.50,Completed
+V0114,2026-09-17,Mousepad,Peripherals,Marketplace,1,39.90,14.50,Completed
+V0115,2026-09-17,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0116,2026-09-17,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0117,2026-09-17,Mousepad,Peripherals,Physical Store,3,39.90,14.50,Completed
+V0118,2026-09-17,64 GB Flash Drive,Storage,Physical Store,1,59.90,27.50,Completed
+V0119,2026-09-17,Wireless Mouse,Peripherals,Physical Store,2,79.90,36.20,Completed
+V0120,2026-09-18,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0121,2026-09-18,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0122,2026-09-18,Wireless Mouse,Peripherals,Marketplace,1,79.90,36.20,Completed
+V0123,2026-09-18,Wireless Mouse,Peripherals,Marketplace,2,79.90,36.20,Completed
+V0124,2026-09-18,USB-C Hub,Accessories,Website,1,129.90,58.20,Completed
+V0125,2026-09-18,Mechanical Keyboard,Peripherals,Physical Store,2,239.90,116.00,Completed
+V0126,2026-09-18,USB-C Cable,Accessories,Physical Store,2,29.90,9.50,Completed
+V0127,2026-09-19,Mechanical Keyboard,Peripherals,Website,2,239.90,116.00,Completed
+V0128,2026-09-19,USB Microphone,Audio,Physical Store,2,249.90,142.00,Completed
+V0129,2026-09-19,Mechanical Keyboard,Peripherals,Physical Store,1,239.90,116.00,Completed
+V0130,2026-09-19,64 GB Flash Drive,Storage,Website,2,59.90,27.50,Completed
+V0131,2026-09-19,Laptop Stand,Accessories,Website,1,89.90,39.00,Completed
+V0132,2026-09-19,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0133,2026-09-19,USB-C Cable,Accessories,Physical Store,2,29.90,9.50,Completed
+V0134,2026-09-20,Wireless Mouse,Peripherals,Website,2,79.90,36.20,Completed
+V0135,2026-09-20,USB-C Cable,Accessories,Physical Store,3,29.90,9.50,Completed
+V0136,2026-09-20,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0137,2026-09-20,Headset,Audio,Website,2,179.90,88.00,Completed
+V0138,2026-09-20,64 GB Flash Drive,Storage,Website,1,59.90,27.50,Completed
+V0139,2026-09-20,USB-C Cable,Accessories,Physical Store,1,29.90,9.50,Completed
+V0140,2026-09-20,USB Microphone,Audio,Physical Store,2,249.90,142.00,Completed
+V0141,2026-09-21,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0142,2026-09-21,Laptop Stand,Accessories,Website,3,89.90,39.00,Completed
+V0143,2026-09-21,Mousepad,Peripherals,Physical Store,1,39.90,14.50,Completed
+V0144,2026-09-21,USB-C Cable,Accessories,Website,1,29.90,9.50,Completed
+V0145,2026-09-21,500 GB SSD,Storage,Marketplace,2,279.90,190.00,Completed
+V0146,2026-09-21,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0147,2026-09-21,500 GB SSD,Storage,Marketplace,3,279.90,190.00,Completed
+V0148,2026-09-22,USB Microphone,Audio,Physical Store,2,249.90,142.00,Completed
+V0149,2026-09-22,500 GB SSD,Storage,Website,3,279.90,190.00,Completed
+V0150,2026-09-22,500 GB SSD,Storage,Physical Store,2,279.90,190.00,Completed
+V0151,2026-09-22,Wireless Mouse,Peripherals,Physical Store,1,79.90,36.20,Completed
+V0152,2026-09-22,USB-C Hub,Accessories,Website,2,129.90,58.20,Completed
+V0153,2026-09-22,Laptop Stand,Accessories,Website,1,89.90,39.00,Completed
+V0154,2026-09-22,Wireless Mouse,Peripherals,Website,1,79.90,36.20,Completed
+V0155,2026-09-23,USB-C Cable,Accessories,Physical Store,2,29.90,9.50,Completed
+V0156,2026-09-23,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0157,2026-09-23,USB Microphone,Audio,Website,3,249.90,142.00,Completed
+V0158,2026-09-23,Headset,Audio,Physical Store,1,179.90,88.00,Completed
+V0159,2026-09-23,Wireless Mouse,Peripherals,Physical Store,1,79.90,36.20,Completed
+V0160,2026-09-23,Mechanical Keyboard,Peripherals,Physical Store,1,239.90,116.00,Completed
+V0161,2026-09-23,USB-C Cable,Accessories,Website,1,29.90,9.50,Completed
+V0162,2026-09-24,Headset,Audio,Website,1,179.90,88.00,Completed
+V0163,2026-09-24,Wireless Mouse,Peripherals,Marketplace,2,79.90,36.20,Completed
+V0164,2026-09-24,500 GB SSD,Storage,Physical Store,3,279.90,190.00,Completed
+V0165,2026-09-24,Laptop Stand,Accessories,Website,1,89.90,39.00,Completed
+V0166,2026-09-24,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0167,2026-09-24,Mechanical Keyboard,Peripherals,Marketplace,3,239.90,116.00,Completed
+V0168,2026-09-24,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0169,2026-09-25,Mousepad,Peripherals,Physical Store,1,39.90,14.50,Completed
+V0170,2026-09-25,USB Microphone,Audio,Website,1,249.90,142.00,Completed
+V0171,2026-09-25,Headset,Audio,Physical Store,3,179.90,88.00,Completed
+V0172,2026-09-25,Laptop Stand,Accessories,Physical Store,2,89.90,39.00,Completed
+V0173,2026-09-25,USB Microphone,Audio,Physical Store,1,249.90,142.00,Completed
+V0174,2026-09-25,USB-C Cable,Accessories,Website,2,29.90,9.50,Completed
+V0175,2026-09-25,USB-C Cable,Accessories,Marketplace,1,29.90,9.50,Completed
+V0176,2026-09-26,Mechanical Keyboard,Peripherals,Physical Store,3,239.90,116.00,Completed
+V0177,2026-09-26,USB-C Hub,Accessories,Physical Store,1,129.90,58.20,Completed
+V0178,2026-09-26,USB Microphone,Audio,Marketplace,3,249.90,142.00,Completed
+V0179,2026-09-26,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0180,2026-09-26,500 GB SSD,Storage,Website,1,279.90,190.00,Completed
+V0181,2026-09-26,USB-C Cable,Accessories,Marketplace,3,29.90,9.50,Completed
+V0182,2026-09-26,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0183,2026-09-27,Wireless Mouse,Peripherals,Physical Store,1,79.90,36.20,Completed
+V0184,2026-09-27,Wireless Mouse,Peripherals,Physical Store,2,79.90,36.20,Completed
+V0185,2026-09-27,64 GB Flash Drive,Storage,Marketplace,1,59.90,27.50,Completed
+V0186,2026-09-27,Mousepad,Peripherals,Physical Store,1,39.90,14.50,Completed
+V0187,2026-09-27,USB-C Hub,Accessories,Website,2,129.90,58.20,Completed
+V0188,2026-09-27,Headset,Audio,Website,2,179.90,88.00,Completed
+V0189,2026-09-27,Mousepad,Peripherals,Marketplace,2,39.90,14.50,Completed
+V0190,2026-09-28,Mechanical Keyboard,Peripherals,Physical Store,3,239.90,116.00,Completed
+V0191,2026-09-28,Wireless Mouse,Peripherals,Website,2,79.90,36.20,Completed
+V0192,2026-09-28,USB Microphone,Audio,Physical Store,3,249.90,142.00,Completed
+V0193,2026-09-28,USB-C Cable,Accessories,Website,2,29.90,9.50,Completed
+V0194,2026-09-28,Mechanical Keyboard,Peripherals,Physical Store,2,239.90,116.00,Completed
+V0195,2026-09-28,Laptop Stand,Accessories,Physical Store,2,89.90,39.00,Completed
+V0196,2026-09-28,Mechanical Keyboard,Peripherals,Website,1,239.90,116.00,Completed
+V0197,2026-09-29,500 GB SSD,Storage,Website,1,279.90,190.00,Completed
+V0198,2026-09-29,Mousepad,Peripherals,Marketplace,1,39.90,14.50,Completed
+V0199,2026-09-29,USB Microphone,Audio,Website,1,249.90,142.00,Completed
+V0200,2026-09-29,Mechanical Keyboard,Peripherals,Website,2,239.90,116.00,Completed
+V0201,2026-09-29,Wireless Mouse,Peripherals,Marketplace,1,79.90,36.20,Completed
+V0202,2026-09-29,Headset,Audio,Website,1,179.90,88.00,Completed
+V0203,2026-09-29,Mousepad,Peripherals,Physical Store,2,39.90,14.50,Completed
+V0204,2026-09-30,Laptop Stand,Accessories,Marketplace,1,89.90,39.00,Completed
+V0205,2026-09-30,USB Microphone,Audio,Marketplace,3,249.90,142.00,Completed
+V0206,2026-09-30,Wireless Mouse,Peripherals,Website,1,79.90,36.20,Completed
+V0207,2026-09-30,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V0208,2026-09-30,500 GB SSD,Storage,Physical Store,1,279.90,190.00,Completed
+V0209,2026-09-30,64 GB Flash Drive,Storage,Physical Store,2,59.90,27.50,Completed
+V0210,2026-09-30,64 GB Flash Drive,Storage,Website,1,59.90,27.50,Completed
+V0010,2026-09-02,Laptop Stand,Accessories,Physical Store,1,89.90,39.00,Completed
+V9991,2026-09-18,Mousepad,Peripherals,Website,2,39.90,14.50,Canceled
+V9992,2026-09-20,USB-C Cable,Accessories,Physical Store,0,29.90,9.50,Completed
+,2026-09-21,USB-C Hub,Accessories,Marketplace,1,129.90,58.20,Completed
