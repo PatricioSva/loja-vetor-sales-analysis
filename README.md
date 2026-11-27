@@ -1,62 +1,63 @@
-# Loja Vetor | Da Planilha ao Python (Projeto 002)
 
-**Análise exploratória e automatização de dados de vendas de uma loja fictícia de produtos de tecnologia.** Projeto complementar à trilha de Matemática & Machine Learning, inspirado nas competências exercitadas na formação **Amazing Data & IA Lab (Nerd Data Lab)**. **Não** utiliza os dados, o nome ou os resultados do caso Café Tambaú.
+# Loja Vetor | Sales Data Analysis with Python
 
-> **Transparência:** os dados da Loja Vetor são **100% sintéticos**, gerados por código para fins educacionais. Não são vendas reais nem resultados observados de qualquer empresa. Projeto desenvolvido com assistência de IA; execução, análise crítica e experimentos próprios do estudante serão documentados nas próximas versões.
+Exploratory data analysis and sales data automation for a fictional technology retail store.
 
-## Perguntas respondidas
+This project complements my studies in Mathematics and Machine Learning and was inspired by the skills developed during the Amazing Data & AI Lab program (Nerd Data Lab).
 
-1. Quanto faturou a loja e qual foi o lucro bruto calculado?
-2. Qual canal gerou maior faturamento?
-3. Quais produtos lideraram o ranking em unidades e quanto renderam de lucro bruto?
-4. Quais categorias atingiram as metas **simuladas** de faturamento?
-5. Como preparar uma série diária de vendas para experimentos futuros de Machine Learning?
+> **Transparency:** All data is synthetic and generated for educational purposes. This project does not represent actual business transactions. AI assistance was used during development.
 
-## Resultados sintéticos de referência (setembro/2026)
+## Project Objectives
 
-| Indicador | Resultado |
+- Clean and preprocess sales data.
+- Calculate revenue and gross profit.
+- Analyze sales performance by channel.
+- Rank products by sales volume and profitability.
+- Evaluate simulated revenue targets.
+- Prepare daily sales data for future Machine Learning experiments.
+
+## Technologies
+
+- Python
+- Pandas
+- Matplotlib
+- Excel
+- CSV
+- Unit Testing
+
+## Synthetic Results — September 2026
+
+| Metric | Result |
 |---|---:|
-| Linhas brutas | 214 |
-| Registros removidos na limpeza | 4 |
-| Pedidos válidos | 210 |
-| Unidades vendidas | 352 |
-| Faturamento | R$ 50.474,80 |
-| Lucro bruto | R$ 24.150,80 |
-| Canal com maior faturamento | Loja física: R$ 25.492,20 |
-| Produto líder por unidades | Microfone USB: 49 unidades |
-| Metas atingidas | Periféricos e Áudio |
+| Raw records | 214 |
+| Removed records | 4 |
+| Valid orders | 210 |
+| Units sold | 352 |
+| Total revenue | BRL 50,474.80 |
+| Gross profit | BRL 24,150.80 |
+| Top sales channel | Physical store |
+| Top-selling product | USB Microphone |
+| Revenue targets achieved | Peripherals and Audio |
 
-**Lucro bruto** = receita de vendas − custo de aquisição dos produtos. Não inclui impostos, frete, despesas fixas, comissões ou devoluções, portanto **não é lucro líquido**.
+Gross profit is calculated as sales revenue minus product acquisition costs. It does not represent net profit.
 
-## Estrutura
+## Repository Structure
 
 ```text
-loja_vetor_analise_vendas/
-├── dados/
-│   ├── vendas_brutas.csv          # dados simulados com ruídos intencionais
-│   └── metas.csv                  # metas fictícias por categoria
-├── saida/
-│   ├── vendas_limpas.csv
-│   ├── canais.csv
-│   ├── produtos.csv
-│   ├── metas.csv
-│   ├── diaria_ml.csv              # base diária para futuro ML
-│   ├── auditoria_limpeza.csv
-│   ├── faturamento_canais.png
-│   └── lucro_produtos.png
-├── entrega/
-│   └── Loja_Vetor_Analise_Setembro_2026.xlsx
-├── tests/test_analise.py
-├── gerar_dados.py                 # reproduz os dados fictícios
-├── analise.py                     # limpeza, agregação e gráficos
-├── RELATORIO.md
-├── REGISTRO.md
-└── requirements.txt
+loja-vetor-sales-analysis/
+├── dados/           # Input datasets
+├── saida/           # Processed data and charts
+├── entrega/         # Excel deliverable
+├── tests/           # Automated tests
+├── gerar_dados.py   # Synthetic data generation
+├── analise.py       # Data analysis pipeline
+├── RELATORIO.md     # Technical report
+├── REGISTRO.md      # Development log
+├── requirements.txt
+└── README.md
 ```
 
-## Como executar no Linux Mint
-
-Abra esta pasta no terminal do VS Code:
+## Getting Started
 
 ```bash
 python3 -m venv .venv
@@ -66,24 +67,36 @@ python analise.py
 python -m unittest discover -s tests -v
 ```
 
-Para reconstruir os CSVs fictícios de entrada, execute `python gerar_dados.py` antes de `python analise.py`.
+To regenerate the synthetic input datasets:
 
-A planilha `entrega/Loja_Vetor_Analise_Setembro_2026.xlsx` é um **artefato de entrega já preparado**, com abas de resumo, dados brutos, dados limpos, canais, produtos, metas, auditoria e série diária. Suas fórmulas de totais recalculam quando as vendas são editadas na própria planilha; ela não é regenerada automaticamente pelo script `analise.py`. Os arquivos CSV e gráficos em `saida/` são regenerados pelo script.
+```bash
+python gerar_dados.py
+python analise.py
+```
 
-## Relação com Machine Learning
+The Excel deliverable is provided separately. The analysis script regenerates CSV outputs and charts, but does not automatically regenerate the Excel workbook.
 
-Este projeto **não treina um modelo preditivo**. Ele desenvolve a base de dados e a análise exploratória necessária para um próximo experimento. O arquivo `saida/diaria_ml.csv` contém receita, pedidos e unidades por dia; a próxima versão poderá construir uma previsão simples de demanda, com corte temporal entre treino e teste. Evitaremos prever receita a partir de variáveis que contenham a própria receita para não criar vazamento de informação.
+## Connection to Machine Learning
 
-Projeto complementar: [Regressão Linear do Zero](https://github.com/PatricioSva/regressao-linear-do-zero).
+This project focuses on data preparation and exploratory analysis rather than predictive modeling.
 
-## Limitações
+The daily sales dataset provides a foundation for future experiments involving demand forecasting, chronological train-test splits, feature engineering, and data leakage prevention.
 
-- A amostra foi gerada artificialmente, portanto os padrões não representam um negócio real.
-- Os registros representam pedidos com um único tipo de produto cada, simplificação explícita.
-- Metas também foram inventadas e não refletem metas de uma organização real.
-- Alguns valores monetários são calculados em ponto flutuante; para sistemas financeiros reais, adotaríamos inteiros em centavos ou `Decimal`.
-- A apresentação da planilha na atividade acadêmica depende dos requisitos e da aceitação do docente; isto **não é** uma substituição automaticamente autorizada para a planilha oficial da aula.
+## Limitations
 
-## Créditos e método
+- All datasets and revenue targets are synthetic.
+- Each order contains a single product type.
+- Gross profit excludes taxes and operational expenses.
+- Floating-point arithmetic is used for monetary calculations.
+- No predictive model has been trained in this project.
 
-Desenvolvido como projeto educacional e de portfólio, com assistência de IA. O trabalho de revisão, execução no ambiente do estudante, interpretação de resultados e melhorias independentes é registrado em `REGISTRO.md`.
+## Author
+
+**Alysson Henrique Patrício da Silva**
+
+Computer Science Student | Academic Teaching Assistant
+
+Machine Learning · Artificial Intelligence · Applied Mathematics
+
+[GitHub](https://github.com/PatricioSva) |
+[LinkedIn](https://www.linkedin.com/in/alysson-henrique-patrício-da-silva-596657449/)
