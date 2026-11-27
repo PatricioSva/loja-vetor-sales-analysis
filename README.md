@@ -51,8 +51,8 @@ loja-vetor-sales-analysis/
 ├── tests/           # Automated tests
 ├── gerar_dados.py   # Synthetic data generation
 ├── analise.py       # Data analysis pipeline
-├── RELATORIO.md     # Technical report
-├── REGISTRO.md      # Development log
+├── REPORT.md     # Technical report
+├── DEVELOPMENT_LOG.md     # Development log
 ├── requirements.txt
 └── README.md
 ```
